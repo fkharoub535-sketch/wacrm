@@ -44,7 +44,8 @@ const SPEC_DEFAULT_STAGES = [
   { nameKey: "qualified", color: "#eab308", position: 1 }, // yellow
   { nameKey: "proposalSent", color: "#f97316", position: 2 }, // orange
   { nameKey: "negotiation", color: "#8b5cf6", position: 3 }, // purple
-  { nameKey: "won", color: "#22c55e", position: 4 }, // green
+  { nameKey: "booking", color: "#b08d3e", position: 4 },
+  { nameKey: "won", color: "#22c55e", position: 5 }, // green
 ] as const;
 
 export default function PipelinesPage() {

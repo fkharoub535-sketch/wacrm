@@ -243,3 +243,18 @@ html[data-theme="rose"] {
     @apply font-sans;
   }
 }
+/* Dar Al Sana brand: champagne pearl surfaces, gold accent, navy ink. */
+html[data-theme="darsana"] {
+  --primary: #b08d3e; --primary-foreground: #11141c; --primary-hover: #c6a256;
+  --primary-soft: rgb(176 141 62 / 0.12); --primary-soft-2: rgb(176 141 62 / 0.22);
+  --ring: #b08d3e; --chart-1: #b08d3e; --chart-2: #2b3450;
+  --sidebar-primary: #b08d3e; --sidebar-primary-foreground: #11141c; --sidebar-ring: #b08d3e;
+}
+html[data-theme="darsana"][data-mode="light"] {
+  --background: #f8f4ea; --foreground: #11141c; --card: #fffdf8; --card-2: #fbf8f1;
+  --card-foreground: #11141c; --popover: #fffdf8; --popover-foreground: #11141c;
+  --secondary: #efe8d8; --muted: #efe8d8; --accent: #efe8d8; --muted-foreground: #62604f;
+  --border: #e4dac3; --input: #e4dac3; --sidebar: #fbf8f1; --sidebar-foreground: #11141c;
+  --sidebar-accent: #efe8d8; --sidebar-border: #e4dac3;
+}
+html[data-theme="darsana"] :is(h1, h2) { font-family: var(--font-display), Georgia, serif; }
